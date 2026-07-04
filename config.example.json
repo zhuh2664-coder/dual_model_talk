@@ -1,0 +1,24 @@
+{
+  "model_a": {
+    "name": "DeepSeek Flash",
+    "provider": "openai-compatible",
+    "base_url": "https://api.deepseek.com",
+    "api_key_env": "DEEPSEEK_API_KEY",
+    "keychain_service": "codex-deepseek-api-key",
+    "model": "deepseek-v4-flash",
+    "max_tokens": 900
+  },
+  "model_b": {
+    "name": "DeepSeek Pro",
+    "provider": "openai-compatible",
+    "base_url": "https://api.deepseek.com",
+    "api_key_env": "DEEPSEEK_API_KEY",
+    "keychain_service": "codex-deepseek-api-key",
+    "model": "deepseek-v4-pro",
+    "max_tokens": 900
+  },
+  "rounds": 4,
+  "mode": "debate",
+  "temperature": 0.3,
+  "stop_when": "round_limit"
+}

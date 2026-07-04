@@ -1,0 +1,5 @@
+# dual_model_talk
+__pycache__/
+*.pyc
+.DS_Store
+runs/
